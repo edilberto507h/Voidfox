@@ -7,7 +7,7 @@
 [![Update from Betterfox](https://github.com/edilberto507h/Voidfox/actions/workflows/Sync_with_Betterfox.yml/badge.svg)](https://github.com/edilberto507h/Voidfox/actions/workflows/Sync_with_Betterfox.yml)
 
 
-Voidfox is a Firefox  `user.js` configuration built from [Betterfox](https://github.com/yokoffing/Betterfox).
+Voidfox is a Firefox `user.js` configuration built from [Betterfox](https://github.com/yokoffing/Betterfox).
 
 ## Install
 
@@ -19,8 +19,8 @@ Voidfox is a Firefox  `user.js` configuration built from [Betterfox](https://git
 
 ## Add an Ad Blocker and DNS protection
 
-1) Get [uBlock Origin](https://addons.mozilla.org/es-ES/firefox/addon/ublock-origin/) with Betterfox [recommended filters](https://github.com/yokoffing/filterlists#guidelines).
-2) See enable [**DNS-level protection**](https://support.mozilla.org/en-US/kb/dns-over-https)
+1. Get [uBlock Origin](https://addons.mozilla.org/es-ES/firefox/addon/ublock-origin/) with Betterfox [recommended filters](https://github.com/yokoffing/filterlists#guidelines).
+2. See enable [**DNS-level protection**](https://support.mozilla.org/en-US/kb/dns-over-https)
     * Check Betterfox configuration [guide](https://github.com/yokoffing/NextDNS-Config) for the best experience.
 
 ## Made for everyday browsing
