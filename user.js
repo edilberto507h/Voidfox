@@ -9,7 +9,7 @@
 
 /****************************************************************************
  * VoidFOX                                                                  *
- * version: 1.0 (synced with Betterfox v152)                                *
+ * version: 1.0 (synced with Betterfox v154)                                *
  * url: https://github.com/edilberto507h/Voidfox                            *
 ****************************************************************************/
 
@@ -22,9 +22,6 @@ user_pref("content.notify.interval", 100000);
 
 /** GFX ***/
 user_pref("gfx.canvas.accelerated.cache-size", 512);
-
-/** JS ***/
-user_pref("javascript.options.baselinejit.threshold", 50);
 
 /** MEDIA CACHE ***/
 user_pref("media.cache_readahead_limit", 3600);
@@ -104,9 +101,6 @@ user_pref("extensions.enabledScopes", 5);
 /** HEADERS / REFERERS ***/
 user_pref("network.http.referer.XOriginTrimmingPolicy", 2);
 
-/** CONTAINERS ***/
-user_pref("privacy.userContext.ui.enabled", true);
-
 /** VARIOUS ***/
 user_pref("pdfjs.enableScripting", false);
 
@@ -144,10 +138,12 @@ user_pref("datareporting.usage.uploadEnabled", false);
 user_pref("app.shield.optoutstudies.enabled", false);
 user_pref("app.normandy.enabled", false);
 user_pref("app.normandy.api_url", "");
+user_pref("nimbus.rollouts.enabled", false);
 
 /** CRASH REPORTS ***/
 user_pref("breakpad.reportURL", "");
 user_pref("browser.tabs.crashReporting.sendReport", false);
+user_pref("browser.crashReports.unsubmittedCheck.enabled", false);
 
 /****************************************************************************
  * SECTION: PESKYFOX                                                        *
