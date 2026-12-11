@@ -197,7 +197,7 @@ user_pref("layout.word_select.eat_space_to_next_word", false);
 user_pref("ui.key.menuAccessKeyFocuses", false);
 
 // Ask for confirmation when closing a window with multiple tabs
-user_pref("browser.tabs.warnOnClose", false);
+user_pref("browser.tabs.warnOnClose", true);
 
 // Disable address bar popping out
 user_pref("browser.urlbar.openViewOnFocus", false);
