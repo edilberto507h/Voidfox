@@ -37,11 +37,7 @@ from pathlib import Path
 # CONFIGURATION
 # =====================================================================
 
-UPSTREAM_URL = (
-    "https://raw.githubusercontent.com/"
-    "yokoffing/Betterfox/main/user.js"
-)
-
+UPSTREAM_URL = "https://raw.githubusercontent.com/yokoffing/Betterfox/main/user.js"
 ROOT = Path(__file__).resolve().parent
 
 OUTPUT_FILE = ROOT / "user.js"
@@ -53,7 +49,6 @@ SYNC_LOG_FILE = ROOT / "sync.log"
 GITIGNORE_FILE = ROOT / ".gitignore"
 
 VOIDFOX_VERSION = "1.0"
-
 HEADER_TITLE = "VoidFOX"
 HEADER_URL = "https://github.com/edilberto507h/Voidfox"
 
@@ -152,17 +147,12 @@ user_pref("browser.tabs.hoverPreview.enabled", false);
 # =====================================================================
 
 PREF_RE = re.compile(
-    r"""^(\s*)user_pref\s*\(\s*(['"])([^'"]+)\2\s*,\s*(.*?)\s*\)\s*;\s*(.*)$"""
-)
+    r"""^(\s*)user_pref\s*\(\s*(['"])([^'"]+)\2\s*,\s*(.*?)\s*\)\s*;\s*(.*)$""")
 
-SUBHEADER_RE = re.compile(
-    r"^\s*/\*\*.*\*\*\*/\s*$"
-)
+SUBHEADER_RE = re.compile(r"^\s*/\*\*.*\*\*\*/\s*$")
 
-VERSION_RE = re.compile(
-    r"version:\s*([0-9]+(?:\.[0-9]+)*)",
-    re.IGNORECASE
-)
+VERSION_RE = re.compile(r"version:\s*([0-9]+(?:\.[0-9]+)*)",
+             re.IGNORECASE)
 
 
 # =====================================================================
