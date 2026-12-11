@@ -1,9 +1,9 @@
 {
-    "voidfox_version": "",
-    "build": 0,
-    "full_version": "",
-    "betterfox_version": "",
-    "upstream_sha256": "",
-    "user_js_sha256": "",
-    "built_at_utc": ""
+    "voidfox_version": "1.0",
+    "build": 1,
+    "full_version": "1.0.1",
+    "betterfox_version": "154",
+    "upstream_sha256": "38a971c7b15225987baf26dd98b884bfb114531b4f6a8f2e0e281fb0352d5240",
+    "user_js_sha256": "af28bdc315c6b6498f961afb258dec1b7809f9114ad81eea17d2453f87072db2",
+    "built_at_utc": "2026-12-11T20:32:30+00:00"
 }
